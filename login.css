@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e9f7ef;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    display: flex;
+    width: 850px;
+    min-height: 500px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+/* Left side */
+
+.login-left {
+    width: 45%;
+    background: #16865b;
+    color: white;
+    padding: 70px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-left h1 {
+    font-size: 35px;
+    margin-bottom: 50px;
+}
+
+.login-left h2 {
+    margin-bottom: 15px;
+}
+
+.login-left p {
+    line-height: 1.7;
+}
+
+/* Right side */
+
+.login-right {
+    width: 55%;
+    padding: 55px 45px;
+}
+
+.login-right h2 {
+    color: #16865b;
+    margin-bottom: 10px;
+}
+
+.login-right > p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #16865b;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0;
+    font-size: 12px;
+}
+
+.options label {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.options a,
+.signup a {
+    color: #16865b;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #16865b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #105d3f;
+}
+
+.login-right .signup {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.home {
+    display: block;
+    text-align: center;
+    color: #16865b;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+@media(max-width: 700px) {
+    .login-container {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .login-left {
+        padding: 35px;
+    }
+
+    .login-left h1 {
+        margin-bottom: 20px;
+    }
+
+    .login-right {
+        padding: 35px 25px;
+    }
+}
